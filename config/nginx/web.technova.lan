@@ -1,0 +1,21 @@
+server {
+    listen 80;
+    server_name web.technova.lan;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name web.technova.lan;
+
+    ssl_certificate     /etc/ssl/certs/technova.crt;
+    ssl_certificate_key /etc/ssl/private/technova.key;
+
+    root /var/www/web.technova.lan;
+    index index.html;
+    ssi on;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

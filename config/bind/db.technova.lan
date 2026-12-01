@@ -1,0 +1,13 @@
+$TTL    604800
+@       IN      SOA     dns.technova.lan. admin.technova.lan. (
+                        2026111001      ; Serial
+                        604800          ; Refresh
+                        86400           ; Retry
+                        2419200         ; Expire
+                        604800 )        ; Negative Cache TTL
+;
+@       IN      NS      dns.technova.lan.
+dns     IN      A       192.168.64.3
+admin   IN      A       192.168.64.3
+web     IN      A       192.168.64.3
+mon     IN      A       192.168.64.3
