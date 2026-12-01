@@ -80,3 +80,19 @@ Adresse IP fixe du serveur : `192.168.64.3`, configurée avec netplan.
 
 ---
 👤 **Amine Aouici** — [CV en ligne](https://amine11171.github.io/cv/) · [GitHub](https://github.com/Amine11171)
+
+## 📸 Captures
+
+| Étape | Capture |
+|---|---|
+| RAID 1 créé | ![](captures/01-raid-creation.jpg) |
+| Panne d'un disque : mode dégradé `[U_]` | ![](captures/02-raid-panne.jpg) |
+| Reconstruction : RAID sain `[UU]` | ![](captures/03-raid-reconstruction.jpg) |
+| Sauvegarde et rotation des archives | ![](captures/04-sauvegarde-rotation.jpg) |
+| Pare-feu ufw | ![](captures/05-pare-feu-ufw.jpg) |
+| SSH : connexion root refusée | ![](captures/06-ssh-root-refuse.jpg) |
+| DNS : réponses de bind9 | ![](captures/07-dns-dig.jpg) |
+| HTTPS testé depuis un autre poste | ![](captures/08-https-curl.jpg) |
+| Page web avec la date du serveur | ![](captures/09-page-web.jpg) |
+| Supervision Netdata | ![](captures/10-netdata.jpg) |
+| Panne DNS puis restauration | ![](captures/11-restauration-dns.jpg) |
